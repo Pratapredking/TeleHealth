@@ -10,18 +10,25 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Add `EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY` from the [Clerk Dashboard](https://dashboard.clerk.com/) to `.env.local`.
+
+3. Start Metro and scan the QR code with Expo Go for SDK 58.
 
    ```bash
-   npx expo start
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+4. Select **Continue with email** to sign in with a verification code inside Expo Go. Enable the Native API and email verification codes in your Clerk project. The browser sign-in option remains available.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Test video calls on Android
+
+Stream Video uses native WebRTC, so video calls require a development build. With the [Android toolchain](https://docs.expo.dev/workflow/android-studio-emulator/) configured and a device or emulator connected, run:
+
+```bash
+npm run android -- --device
+```
+
+For later development-build sessions, run `npx expo start --dev-client`.
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
@@ -48,3 +55,4 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# TeleHealth
